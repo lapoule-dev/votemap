@@ -102,6 +102,8 @@ Every explanatory variable and every electoral outcome is a catalogue entry (`ca
 - unit, dimensions and native level on each, aggregation rule (sum, population-weighted mean, median not aggregable…);
 - transformations (log, share, standardisation) and whether a value is observed, derived or approximated.
 
+A first list of 423 candidate variables in 28 families, with their hypothesised mechanism and possible source, is in `catalog/candidate_variables.csv` (see `catalog/README.md`); it is unverified and open-ended.
+
 Adding a variable means adding a catalogue entry and, if needed, a source loader. The modelling code reads the catalogue and does not name variables.
 
 ### 5.3 Layout

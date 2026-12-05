@@ -1,0 +1,424 @@
+id,family_code,family,variable,mechanism,measure,possible_source,native_level,availability
+DEM-01,DEM,Demography,Median age,"older and younger populations differ in priorities, risk exposure and party loyalty",median age of residents,Insee census,commune,open
+DEM-02,DEM,Demography,Share aged 65 and over,retirees are protected from labour-market shocks and vote at high rates,share of population 65+,Insee census,commune,open
+DEM-03,DEM,Demography,Share aged 18-29,young adults abstain more and are more exposed to precarious work,share of population 18-29,Insee census,commune,open
+DEM-04,DEM,Demography,Speed of ageing,a fast-ageing place may feel decline before it shows in levels,change in median age over 10 years,Insee census,commune,open
+DEM-05,DEM,Demography,Dependency ratio,fewer working-age residents means weaker local economy and tax base,(under 20 + 65+) / 20-64,Insee census,commune,open
+DEM-06,DEM,Demography,Sex ratio among adults,male-heavy places can signal out-migration of young women,men per 100 women aged 20-39,Insee census,commune,open
+DEM-07,DEM,Demography,Population growth,"growth and decline change local services, prices and mood",annual population growth rate,Insee census,commune,open
+DEM-08,DEM,Demography,Natural balance,more deaths than births is a visible sign of decline,"births minus deaths per 1,000",Insee civil registration,commune,open
+DEM-09,DEM,Demography,Migratory balance,arrivals and departures reshape local social composition,"net migration per 1,000",Insee census,commune,open
+DEM-10,DEM,Demography,Share of recent arrivals,newcomers bring different preferences and may be less integrated locally,share living elsewhere one year earlier,Insee census,commune,open
+DEM-11,DEM,Demography,Residential stability,long-term residents carry local memory and attachment,share in same dwelling for 10+ years,Insee census,commune,open
+DEM-12,DEM,Demography,Arrivals from large cities,urban leavers bring urban preferences to rural areas,"share of arrivals from cities over 200,000",Insee census flows,commune,open
+DEM-13,DEM,Demography,Out-migration of graduates,"brain drain leaves a less educated, older population",net migration of graduates aged 20-34,Insee census flows,commune,open
+DEM-14,DEM,Demography,Population density,"density shapes contact with diversity, services and collective life",inhabitants per km2,Insee,commune,open
+DEM-15,DEM,Demography,Commune size,small communes have stronger local notables and different social control,population of the commune,Insee,commune,open
+DEM-16,DEM,Demography,Population of the urban area,position in the urban hierarchy shapes opportunity,population of the attraction area,Insee zoning,commune,open
+DEM-17,DEM,Demography,Birth cohort structure,generations socialised in different eras hold different loyalties,share of residents per birth decade,Insee census,commune,open
+DEM-18,DEM,Demography,Fertility rate,families with children have different needs and concerns,total fertility rate,Insee,department,open
+DEM-19,DEM,Demography,Life expectancy,short lives signal accumulated hardship,life expectancy at birth,Insee,department,open
+DEM-20,DEM,Demography,Seasonal population,tourist and second-home areas have mixed local and outside interests,ratio of tourist capacity to residents,Insee tourism,commune,open
+HH-01,HH,Households and family,Share of one-person households,isolation weakens social ties and support networks,share of households with one person,Insee census,commune,open
+HH-02,HH,Households and family,Share of single-parent families,single parents face time and income constraints,share of families with one parent,Insee census,commune,open
+HH-03,HH,Households and family,Mean household size,larger households pool resources and needs,persons per household,Insee census,commune,open
+HH-04,HH,Households and family,Share of couples with children,family life cycle shapes priorities on schools and safety,share of households,Insee census,commune,open
+HH-05,HH,Households and family,Share of large families,large families depend more on benefits and housing,share of families with 3+ children,Insee census,commune,open
+HH-06,HH,Households and family,Divorce and separation rate,family breakdown may relate to precarity and isolation,"divorces per 1,000 married",Ministry of Justice,department,unknown
+HH-07,HH,Households and family,Share of elderly living alone,isolated elderly depend on local services and contact,share of 75+ living alone,Insee census,commune,open
+HH-08,HH,Households and family,Women's employment rate,dual-earner households differ in income and gender attitudes,employment rate of women 25-54,Insee census,commune,open
+HH-09,HH,Households and family,Gender pay gap,local gender inequality may shape attitudes,ratio of women's to men's mean wage,Insee salaries database,zone,open
+HH-10,HH,Households and family,Share of adults never married,marital status relates to isolation and life course,share of 30-49 never married or in civil partnership,Insee census,commune,open
+HH-11,HH,Households and family,Grandparent proximity,family support networks substitute for public services,share of elderly with children in same commune,,individual,survey
+EDU-01,EDU,Education,Share without a diploma,low education goes with exposure to economic change and different values,share of non-students 15+ with no diploma,Insee census,commune,open
+EDU-02,EDU,Education,Share with vocational diploma only,skilled manual workers were hit by deindustrialisation,share with CAP or BEP as highest diploma,Insee census,commune,open
+EDU-03,EDU,Education,Share with baccalaureate,the baccalaureate marks a social divide,share with bac as highest diploma,Insee census,commune,open
+EDU-04,EDU,Education,Share of higher-education graduates,higher education goes with mobility and cultural liberalism,share with bac+2 or more,Insee census,commune,open
+EDU-05,EDU,Education,Share with bac+5 or more,elite graduates concentrate in metropolises,share with master or more,Insee census,commune,open
+EDU-06,EDU,Education,Education gap between generations,rapid educational change can split a community,graduate share 25-34 minus 55-64,Insee census,commune,open
+EDU-07,EDU,Education,Early school leaving,dropouts face lasting labour-market disadvantage,share of 18-24 not in education without diploma,Insee census,commune,open
+EDU-08,EDU,Education,"Youth not in employment, education or training",idle youth signal blocked prospects,NEET share among 15-24,Insee census,commune,open
+EDU-09,EDU,Education,Social position index of schools,school composition reflects and reproduces local stratification,mean social position index of local schools,Ministry of Education,commune,open
+EDU-10,EDU,Education,Distance to nearest high school,remoteness from schools limits educational paths,travel time to nearest lycée,Ministry of Education + road network,commune,open
+EDU-11,EDU,Education,Distance to nearest university,remoteness from higher education limits mobility,travel time to nearest university site,Ministry of Higher Education,commune,open
+EDU-12,EDU,Education,School closures,losing a school is a symbolic loss for a village,primary school closures over 10 years,Ministry of Education,commune,open
+EDU-13,EDU,Education,Share of private schooling,private schooling reflects religious and social segregation,share of pupils in private schools,Ministry of Education,commune,open
+EDU-14,EDU,Education,Literacy rate in the 19th century,long-run human capital shapes current structures,share of literate conscripts or spouses,historical sources,department,unknown
+EDU-15,EDU,Education,Student population,students vote differently and change local life,"students per 1,000 inhabitants",Insee census,commune,open
+OCC-01,OCC,Occupation and social class,Share of manual workers,manual workers were a left bloc and shifted with industrial decline,share of workers among employed,Insee census,commune,open
+OCC-02,OCC,Occupation and social class,Share of clerical workers,lower service jobs carry low pay and low status,share of employees among employed,Insee census,commune,open
+OCC-03,OCC,Occupation and social class,Share of intermediate professions,middle-class technicians and teachers have specific loyalties,share among employed,Insee census,commune,open
+OCC-04,OCC,Occupation and social class,Share of managers and higher professions,upper classes are less exposed to economic risk,share among employed,Insee census,commune,open
+OCC-05,OCC,Occupation and social class,Share of farmers,farmers have distinct economic interests and traditions,share among employed,Insee census,commune,open
+OCC-06,OCC,Occupation and social class,Share of craftsmen and shopkeepers,self-employed favour low taxes and fear competition,share among employed,Insee census,commune,open
+OCC-07,OCC,Occupation and social class,Share of public-sector employees,public employees have job security and specific stakes,share of employment in public administration,Insee census,commune,open
+OCC-08,OCC,Occupation and social class,Share of retirees by former occupation,retirees keep class identities of their working life,"share of retired former workers, managers…",Insee census,commune,open
+OCC-09,OCC,Occupation and social class,Share of low-skilled service jobs,"care, cleaning and logistics jobs are low paid and isolated","share in personal services, cleaning, logistics",Insee census detailed occupations,commune,open
+OCC-10,OCC,Occupation and social class,Share of logistics workers,warehouse work is precarious and physically demanding,employment in transport and warehousing,Urssaf,commune,open
+OCC-11,OCC,Occupation and social class,Occupational mix,segregated places differ from mixed ones,entropy or dissimilarity index across classes,Insee census,commune,open
+OCC-12,OCC,Occupation and social class,Social mobility prospects,low mobility means blocked prospects for children,intergenerational income rank mobility,academic estimates,zone,unknown
+OCC-13,OCC,Occupation and social class,Subjective class identification,feeling working class or middle class shapes voting,self-reported class,surveys,individual,survey
+OCC-14,OCC,Occupation and social class,Downward mobility relative to parents,declassing may breed resentment,occupation compared with parents,Insee FQP survey,individual,survey
+EMP-01,EMP,Employment and labour market,Unemployment rate,joblessness brings hardship and dissatisfaction,unemployed / labour force,Insee census,commune,open
+EMP-02,EMP,Employment and labour market,Change in unemployment,rising unemployment may matter more than its level,change over 5 years,Insee census,commune,open
+EMP-03,EMP,Employment and labour market,Registered job seekers,registered unemployment is more timely than census data,job seekers per working-age population,France Travail,commune,open
+EMP-04,EMP,Employment and labour market,Long-term unemployment,lasting exclusion from work erodes trust,share unemployed for over a year,France Travail,commune,open
+EMP-05,EMP,Employment and labour market,Youth unemployment,young people without jobs face blocked transitions,unemployment rate 15-24,Insee census,commune,open
+EMP-06,EMP,Employment and labour market,Share of temporary contracts,insecure contracts expose workers to risk,share of fixed-term and agency contracts,Insee census,commune,open
+EMP-07,EMP,Employment and labour market,Share of part-time work,involuntary part-time means underemployment,share of employed in part-time,Insee census,commune,open
+EMP-08,EMP,Employment and labour market,Employment rate,the share of adults in work measures inclusion,employed / population 15-64,Insee census,commune,open
+EMP-09,EMP,Employment and labour market,Jobs to workers ratio,places without jobs force commuting,jobs located / employed residents,Insee census,commune,open
+EMP-10,EMP,Employment and labour market,Job growth,job creation or destruction shapes local prospects,change in salaried jobs over 5 years,Urssaf,commune,open
+EMP-11,EMP,Employment and labour market,Exposure to automation,routine jobs at risk of automation create anxiety,share of jobs with high automation risk,academic task indices,zone,unknown
+EMP-12,EMP,Employment and labour market,Exposure to offshoring,offshorable jobs face foreign competition,share of offshorable occupations,academic indices,zone,unknown
+EMP-13,EMP,Employment and labour market,Work in shifts or at night,atypical hours limit social life,share working nights or weekends,Insee labour force survey,individual,survey
+EMP-14,EMP,Employment and labour market,Physical hardship at work,arduous work wears bodies and shortens careers,exposure to physical strain,DARES working conditions survey,individual,survey
+EMP-15,EMP,Employment and labour market,Union presence at workplace,unions transmit political socialisation,share of employees with a union representative,DARES,region,survey
+EMP-16,EMP,Employment and labour market,Union membership,unions historically anchored workers on the left,union density,DARES,national,open
+EMP-17,EMP,Employment and labour market,Strikes and labour conflict,conflicts mobilise and politicise,strike days per employee,DARES,department,unknown
+EMP-18,EMP,Employment and labour market,Cross-border workers,border workers earn more and see other systems,share working in another country,Insee census,commune,open
+EMP-19,EMP,Employment and labour market,Platform and gig work,app-based work lacks protection,share of self-employed micro-entrepreneurs in delivery and transport,Urssaf auto-entrepreneurs,department,open
+EMP-20,EMP,Employment and labour market,Share of micro-entrepreneurs,micro-business status often hides precarity,micro-entrepreneurs per active population,Urssaf,commune,open
+IND-01,IND,Economic structure and deindustrialisation,Share of industrial employment,industry built working-class communities,share of jobs in manufacturing,Insee / Urssaf,commune,open
+IND-02,IND,Economic structure and deindustrialisation,Loss of industrial employment,the loss of industry destroys jobs and identity,change in industrial jobs since a base year,Insee / Urssaf,commune,open
+IND-03,IND,Economic structure and deindustrialisation,Plant closures,"a closure is a dated, visible shock",number of closures of establishments with 50+ employees,Sirene + press,commune,unknown
+IND-04,IND,Economic structure and deindustrialisation,Mass layoffs,collective layoffs mark a community,jobs lost in job-protection plans,DARES,department,unknown
+IND-05,IND,Economic structure and deindustrialisation,Exposure to import competition,competition from low-wage countries cuts local jobs,imports per worker weighted by local sector mix,customs data + Urssaf,zone,open
+IND-06,IND,Economic structure and deindustrialisation,Exposure to Chinese imports,the China shock hit specific industries,shift-share exposure to Chinese import growth,academic estimates,zone,unknown
+IND-07,IND,Economic structure and deindustrialisation,Sector concentration,places dependent on one employer or sector are fragile,Herfindahl index of employment by sector,Urssaf,commune,open
+IND-08,IND,Economic structure and deindustrialisation,Dependence on one employer,a single large employer creates vulnerability,share of local jobs in the largest employer,Sirene,commune,unknown
+IND-09,IND,Economic structure and deindustrialisation,Mining heritage,mining basins have distinct histories,past mining employment,historical sources,commune,unknown
+IND-10,IND,Economic structure and deindustrialisation,Share of employment in agriculture,agricultural economies have their own cycles,share of jobs in agriculture,Insee,commune,open
+IND-11,IND,Economic structure and deindustrialisation,Share of employment in tourism,tourism brings seasonal low-paid jobs,share of jobs in hotels and restaurants,Urssaf,commune,open
+IND-12,IND,Economic structure and deindustrialisation,Share of employment in public services,public jobs stabilise local economies,"share of jobs in health, education, administration",Insee,commune,open
+IND-13,IND,Economic structure and deindustrialisation,Share of employment in the knowledge economy,knowledge jobs concentrate in metropolises,"share in IT, finance, research",Insee,commune,open
+IND-14,IND,Economic structure and deindustrialisation,Business creations,entrepreneurship signals local dynamism,"new firms per 1,000 inhabitants",Insee / Sirene,commune,open
+IND-15,IND,Economic structure and deindustrialisation,Business failures,bankruptcies signal local distress,"insolvencies per 1,000 firms",Banque de France / BODACC,department,open
+IND-16,IND,Economic structure and deindustrialisation,Shop vacancy rate,empty shop fronts signal town-centre decline,share of vacant commercial premises,private surveys,commune,unknown
+IND-17,IND,Economic structure and deindustrialisation,Out-of-town retail,big-box retail displaces town centres,commercial floor area in out-of-town zones,CDAC decisions,commune,unknown
+IND-18,IND,Economic structure and deindustrialisation,Productivity of local firms,productive places pay higher wages,value added per worker,Insee Ésane,zone,restricted
+IND-19,IND,Economic structure and deindustrialisation,Defence and military presence,barracks closures hit small towns,military jobs and base closures,Ministry of Armed Forces,commune,unknown
+IND-20,IND,Economic structure and deindustrialisation,Exposure to energy transition,fossil-fuel and car industries face transition risk,share of jobs in at-risk sectors,Urssaf,zone,open
+IND-21,IND,Economic structure and deindustrialisation,Share of foreign-owned firms,foreign ownership exposes jobs to decisions taken elsewhere,share of employment in foreign-controlled firms,Insee LIFI,zone,restricted
+INC-01,INC,"Income, wealth and inequality",Median disposable income,income shapes economic security and stakes,median disposable income per consumption unit,Insee Filosofi,commune,open
+INC-02,INC,"Income, wealth and inequality",Poverty rate,poverty brings hardship and dependence on transfers,share below 60% of median,Insee Filosofi,commune,open
+INC-03,INC,"Income, wealth and inequality",Income inequality,inequality may breed resentment or solidarity,interdecile ratio D9/D1,Insee Filosofi,commune,open
+INC-04,INC,"Income, wealth and inequality",Share of low middle class,the near-poor lose benefits and fear falling,share between 60% and 100% of median,Insee Filosofi,commune,open
+INC-05,INC,"Income, wealth and inequality",Income growth,stagnant incomes may matter more than levels,change in median income over 10 years,Insee Filosofi / DGFiP,commune,open
+INC-06,INC,"Income, wealth and inequality",Income relative to region,relative deprivation compares with neighbours,local median / regional median,Insee Filosofi,commune,open
+INC-07,INC,"Income, wealth and inequality",Share of income from transfers,dependence on benefits shapes views of the state,share of social benefits in disposable income,Insee Filosofi,commune,open
+INC-08,INC,"Income, wealth and inequality",Share of income from pensions,pensioners have stable income from the state,share of pensions in income,Insee Filosofi,commune,open
+INC-09,INC,"Income, wealth and inequality",Share of income from wealth,capital income reflects wealth,share of property income,Insee Filosofi,commune,open
+INC-10,INC,"Income, wealth and inequality",Share of taxable households,households paying income tax relate differently to taxation,share of tax households liable to income tax,DGFiP IRCOM,commune,open
+INC-11,INC,"Income, wealth and inequality",Wealth tax payers,concentrations of the wealthy,"wealth-tax or property-wealth-tax payers per 1,000",DGFiP,commune,open
+INC-12,INC,"Income, wealth and inequality",Minimum income recipients,reliance on the RSA marks exclusion,RSA recipients per adults,CAF,commune,open
+INC-13,INC,"Income, wealth and inequality",Activity bonus recipients,the working poor depend on top-ups,prime d'activité recipients,CAF,commune,open
+INC-14,INC,"Income, wealth and inequality",Housing benefit recipients,housing aid reflects rent burden,APL recipients per household,CAF,commune,open
+INC-15,INC,"Income, wealth and inequality",Over-indebtedness,debt traps cause stress and exclusion,"over-indebtedness files per 1,000 adults",Banque de France,department,open
+INC-16,INC,"Income, wealth and inequality",Bank account access,financial exclusion,bank branches per inhabitant,Banque de France,commune,unknown
+INC-17,INC,"Income, wealth and inequality",Cost of living,high prices cut purchasing power,local price level index,Insee spatial price comparisons,region,unknown
+INC-18,INC,"Income, wealth and inequality",Food insecurity,reliance on food banks signals deprivation,food-aid recipients per inhabitant,food-bank networks,department,unknown
+INC-19,INC,"Income, wealth and inequality",Energy poverty,inability to heat or fuel the car,share of households spending over 8% of income on home energy,ONPE / Géodip,commune,open
+INC-20,INC,"Income, wealth and inequality",Inheritance prospects,wealth from parents shapes life chances,share expecting an inheritance,Insee wealth survey,individual,survey
+INC-21,INC,"Income, wealth and inequality",Perceived purchasing power,feeling of losing purchasing power drives discontent,self-reported change in living standard,surveys,individual,survey
+HOU-01,HOU,Housing and property,Share of owner-occupiers,owners have stakes in local property values,share of households owning their home,Insee census,commune,open
+HOU-02,HOU,Housing and property,Share of social housing,social housing concentrates low-income and immigrant households,share of social rental dwellings,RPLS,commune,open
+HOU-03,HOU,Housing and property,Share of private renters,renters are more mobile and exposed to rent rises,share of households renting privately,Insee census,commune,open
+HOU-04,HOU,Housing and property,Property prices,prices reflect attractiveness and wealth,median price per m2,DVF,commune,open
+HOU-05,HOU,Housing and property,Change in property prices,falling prices trap owners; rising prices exclude newcomers,change over 5 years,DVF,commune,open
+HOU-06,HOU,Housing and property,Housing affordability,high prices relative to income push people out,price of 60 m2 / median income,DVF + Filosofi,commune,open
+HOU-07,HOU,Housing and property,Rent level,rent burden squeezes budgets,median rent per m2,rent observatories / ANIL,commune,open
+HOU-08,HOU,Housing and property,Vacancy rate,empty dwellings signal decline,share of vacant dwellings,Insee census / LOVAC,commune,open
+HOU-09,HOU,Housing and property,Second homes,second homes raise prices and empty villages in winter,share of second homes,Insee census,commune,open
+HOU-10,HOU,Housing and property,Share of detached houses,"house-dwellers live in a more private, car-based world",share of houses among dwellings,Insee census,commune,open
+HOU-11,HOU,Housing and property,Recent housing construction,new estates bring newcomers and change landscapes,"dwellings built in last 10 years per 1,000",Sitadel,commune,open
+HOU-12,HOU,Housing and property,Overcrowding,lack of space strains families,share of overcrowded dwellings,Insee census,commune,open
+HOU-13,HOU,Housing and property,Substandard housing,poor housing harms health and dignity,share of potentially unfit private housing,Anah / Filocom,commune,restricted
+HOU-14,HOU,Housing and property,Energy performance of housing,poorly insulated homes cost more to heat,share of dwellings rated F or G,ADEME DPE,commune,open
+HOU-15,HOU,Housing and property,Home heating fuel,oil and gas heating exposes to price shocks,"share heated by oil, gas, electricity, wood",Insee census,commune,open
+HOU-16,HOU,Housing and property,Priority urban neighbourhoods,concentrated deprivation and targeted policies,share of population in QPV,ANCT,commune,open
+HOU-17,HOU,Housing and property,Urban renewal programmes,demolition and rebuilding reshape neighbourhoods,presence and spending of ANRU projects,ANRU,commune,open
+HOU-18,HOU,Housing and property,Residential segregation,separation of social groups within a city,dissimilarity index by income between IRIS,Insee Filosofi,commune,open
+HOU-19,HOU,Housing and property,Mortgage burden,indebted owners are exposed to rate rises,share of owners with a mortgage,Insee census,commune,open
+HOU-20,HOU,Housing and property,Homelessness,visible homelessness shapes perceptions of disorder,"homeless count per 1,000",local counts,commune,unknown
+HOU-21,HOU,Housing and property,Gated and private communities,withdrawal into private spaces,share of dwellings in gated developments,,commune,unknown
+SRV-01,SRV,Public services and facilities,Distance to a general practitioner,access to care is a basic service,travel time to nearest GP,BPE / Ameli,commune,open
+SRV-02,SRV,Public services and facilities,Medical density,medical deserts signal abandonment,accessibility index to GPs (APL),DREES,commune,open
+SRV-03,SRV,Public services and facilities,Distance to an emergency service,remote emergencies are a vital risk,travel time to nearest emergency unit,DREES,commune,open
+SRV-04,SRV,Public services and facilities,Maternity closures,maternity closures are symbolic and practical losses,closures within 30 minutes,DREES,commune,open
+SRV-05,SRV,Public services and facilities,Hospital closures and downgrading,loss of hospital services,closures or downgrades of services,DREES / press,commune,unknown
+SRV-06,SRV,Public services and facilities,Post office presence,the post office is a symbol of the state's presence,post office or relay point in the commune,La Poste open data,commune,open
+SRV-07,SRV,Public services and facilities,Post office closures,a closure is a visible withdrawal,conversions of offices to relay points,La Poste,commune,unknown
+SRV-08,SRV,Public services and facilities,France services points,one-stop public service points,distance to nearest France services point,ANCT,commune,open
+SRV-09,SRV,Public services and facilities,Tax and social security offices,closing counters forces online procedures,distance to nearest office,BPE,commune,open
+SRV-10,SRV,Public services and facilities,Police or gendarmerie station,presence of security forces,distance to nearest station,BPE,commune,open
+SRV-11,SRV,Public services and facilities,Gendarmerie brigade closures,withdrawal of the state from rural areas,closures over 10 years,Ministry of the Interior,commune,unknown
+SRV-12,SRV,Public services and facilities,Courts closures,judicial map reform removed local courts,courts closed since 2008,Ministry of Justice,commune,open
+SRV-13,SRV,Public services and facilities,Railway station and line closures,loss of rail links isolates,station served / closed lines,SNCF open data,commune,open
+SRV-14,SRV,Public services and facilities,Grocery store presence,the last shop is a social hub,food shop in the commune,BPE,commune,open
+SRV-15,SRV,Public services and facilities,Bakery presence,the bakery is a daily meeting point,bakery in the commune,BPE,commune,open
+SRV-16,SRV,Public services and facilities,Café and bar presence,cafés are places of sociability,"cafés per 1,000 inhabitants",BPE / Sirene,commune,open
+SRV-17,SRV,Public services and facilities,Café closures,losing the café weakens social life,change in number of cafés,Sirene,commune,open
+SRV-18,SRV,Public services and facilities,Pharmacy presence,pharmacies are a proximity health service,pharmacy in the commune,BPE,commune,open
+SRV-19,SRV,Public services and facilities,Childcare availability,"lack of childcare constrains work, especially for women",childcare places per 100 children under 3,CNAF / DREES,commune,open
+SRV-20,SRV,Public services and facilities,Elderly care facilities,care for the old,"nursing home beds per 1,000 aged 75+",DREES / FINESS,commune,open
+SRV-21,SRV,Public services and facilities,Sports facilities,sport is a place of collective life,"facilities per 1,000 inhabitants",Ministry of Sports RES,commune,open
+SRV-22,SRV,Public services and facilities,Libraries and cultural venues,culture access,"libraries, cinemas, theatres per inhabitant",BPE / Ministry of Culture,commune,open
+SRV-23,SRV,Public services and facilities,Cinema presence,local cinema as a cultural hub,cinema screens within 15 minutes,CNC,commune,open
+SRV-24,SRV,Public services and facilities,Banking and cash access,loss of ATMs and branches,ATM within 10 minutes,Banque de France,commune,unknown
+SRV-25,SRV,Public services and facilities,Overall access to everyday services,remoteness from the basket of everyday services,mean travel time to the BPE everyday basket,Insee,commune,open
+SRV-26,SRV,Public services and facilities,Change in service access,losing services may matter more than lacking them,change in mean access time over 10 years,BPE vintages,commune,open
+SRV-27,SRV,Public services and facilities,Dematerialisation of procedures,online-only procedures exclude the less connected,share of procedures only online,,national,unknown
+SRV-28,SRV,Public services and facilities,Waiting times for public services,slow services frustrate,"waiting time for ID cards, appointments",,department,unknown
+MOB-01,MOB,Mobility and transport,Commuting time,long commutes eat time and money,median home-work travel time,Insee census flows,commune,open
+MOB-02,MOB,Mobility and transport,Commuting distance,distance to work exposes to fuel prices,median home-work distance,Insee census flows,commune,open
+MOB-03,MOB,Mobility and transport,Car dependence,people without alternatives depend on the car,share commuting by car,Insee census,commune,open
+MOB-04,MOB,Mobility and transport,Households with two or more cars,multi-car households bear high transport costs,share of households with 2+ cars,Insee census,commune,open
+MOB-05,MOB,Mobility and transport,Households without a car,carless households are stuck where transit is poor,share without a car,Insee census,commune,open
+MOB-06,MOB,Mobility and transport,Public transport supply,transit provides alternatives to the car,departures per day within 500 m,GTFS feeds (transport.data.gouv.fr),commune,open
+MOB-07,MOB,Mobility and transport,Fuel price exposure,fuel price rises hit car-dependent households,fuel spending share or km driven per household,Insee / modelling,commune,unknown
+MOB-08,MOB,Mobility and transport,Local fuel price,fuel prices vary by station and region,mean diesel price within 10 km,fuel price open data,commune,open
+MOB-09,MOB,Mobility and transport,Speed limit reduction to 80 km/h,the 2018 measure was felt as a constraint on rural drivers,share of secondary roads affected,road authorities,department,unknown
+MOB-10,MOB,Mobility and transport,Speed cameras,automatic fines felt as punitive,speed cameras per km of road,Ministry of the Interior,department,open
+MOB-11,MOB,Mobility and transport,Low-emission zones,restrictions on old cars hit modest households,commune inside or near a ZFE,Ministry of Ecology,commune,open
+MOB-12,MOB,Mobility and transport,Toll motorway access,tolls add costs,distance to nearest motorway junction,road network,commune,open
+MOB-13,MOB,Mobility and transport,Distance to a high-speed rail station,connection to the national network,travel time to TGV station,SNCF,commune,open
+MOB-14,MOB,Mobility and transport,Distance to an airport,connection to the world,travel time to nearest airport,road network,commune,open
+MOB-15,MOB,Mobility and transport,Broadband coverage,digital connection substitutes for physical access,share of premises with fibre,Arcep,commune,open
+MOB-16,MOB,Mobility and transport,Mobile coverage,white zones isolate,4G coverage quality,Arcep / ANFR,commune,open
+MOB-17,MOB,Mobility and transport,Driving licence,no licence means no autonomy in rural areas,share of adults with a licence,,individual,survey
+TER-01,TER,Territory and urban form,Density class,the urban-rural gradient structures many votes,Insee density grid class,Insee,commune,open
+TER-02,TER,Territory and urban form,Position in urban area,"centre, inner suburb, outer suburb, isolated",Insee attraction-area category,Insee,commune,open
+TER-03,TER,Territory and urban form,Distance to the nearest large city,remoteness from metropolises,"travel time to city over 200,000",Insee / road network,commune,open
+TER-04,TER,Territory and urban form,Distance to a small town centre,small towns are the frontline of service decline,"travel time to nearest town with 10,000+",Insee,commune,open
+TER-05,TER,Territory and urban form,Peri-urban growth,fast-growing outer suburbs,population growth in peri-urban belts,Insee,commune,open
+TER-06,TER,Territory and urban form,Mountain area,mountain areas have specific economies,mountain-zone classification,ANCT,commune,open
+TER-07,TER,Territory and urban form,Coastal area,coasts attract retirees and tourists,commune on the coast,Insee,commune,open
+TER-08,TER,Territory and urban form,Border area,border areas face cross-border flows and comparison,distance to national border,geography,commune,open
+TER-09,TER,Territory and urban form,Island and overseas territory,overseas territories have specific histories and economies,overseas department or territory,Insee,commune,open
+TER-10,TER,Territory and urban form,Artificialisation of land,urban sprawl changes landscapes,share of land artificialised,Cerema / Corine,commune,open
+TER-11,TER,Territory and urban form,Land consumption rate,speed of landscape change,hectares artificialised per year,Cerema,commune,open
+TER-12,TER,Territory and urban form,Town-centre revitalisation programmes,public investment in small towns,Action cœur de ville or Petites villes de demain,ANCT,commune,open
+TER-13,TER,Territory and urban form,Rural revitalisation zones,tax incentives for rural areas,ZRR status,ANCT,commune,open
+TER-14,TER,Territory and urban form,Commune mergers,losing a commune's identity in a merger,commune merged into a new commune,Insee COG,commune,open
+TER-15,TER,Territory and urban form,Intercommunal size,large intercommunal bodies may feel distant,population and number of communes in the EPCI,DGCL,epci,open
+TER-16,TER,Territory and urban form,Altitude and terrain,physical isolation,"mean altitude, ruggedness",IGN,commune,open
+TER-17,TER,Territory and urban form,Spatial halo,neighbouring characteristics spill over,spatial lag of any variable,derived,commune,open
+ENV-01,ENV,Environment and climate,Air pollution,pollution harms health and may relate to deprivation,annual mean PM2.5 and NO2,Atmo / Ineris,commune,open
+ENV-02,ENV,Environment and climate,Noise exposure,noise degrades quality of life,share exposed to road or airport noise,noise maps,commune,open
+ENV-03,ENV,Environment and climate,Green space access,green space supports wellbeing,green area within 300 m,Corine / OSM,commune,open
+ENV-04,ENV,Environment and climate,Flood risk,exposure to natural hazards,share of population in flood-prone zones,Géorisques,commune,open
+ENV-05,ENV,Environment and climate,Natural disasters declared,disasters disrupt and test public response,CatNat declarations over 10 years,Géorisques,commune,open
+ENV-06,ENV,Environment and climate,Drought and water restrictions,water scarcity affects farmers and residents,days under water restrictions,VigiEau / Propluvia,department,open
+ENV-07,ENV,Environment and climate,Heatwaves,heat stress affects the old and outdoor workers,number of heatwave days,Météo-France,commune,open
+ENV-08,ENV,Environment and climate,Industrial risk sites,living near hazardous plants,Seveso sites within 5 km,Géorisques,commune,open
+ENV-09,ENV,Environment and climate,Polluted soils,legacy pollution,polluted sites in the commune,Géorisques,commune,open
+ENV-10,ENV,Environment and climate,Wind turbines nearby,turbines change landscapes and divide communities,turbines within 10 km,ODRÉ / DREAL,commune,open
+ENV-11,ENV,Environment and climate,Solar farms,land use conflicts over energy,ground solar capacity in the commune,ODRÉ,commune,open
+ENV-12,ENV,Environment and climate,Nuclear plant nearby,nuclear plants bring jobs and risk,distance to nearest plant,ASN,commune,open
+ENV-13,ENV,Environment and climate,Wolf presence,wolf attacks on livestock oppose farmers and environmental rules,wolf predation events,OFB / DREAL,commune,open
+ENV-14,ENV,Environment and climate,Environmental regulation burden,rules felt as imposed from outside,share of land under Natura 2000 or protected status,INPN,commune,open
+ENV-15,ENV,Environment and climate,Climate change exposure,projected warming and risk,projected change in temperature and rainfall,DRIAS,commune,open
+ENV-16,ENV,Environment and climate,Agricultural pesticide use,pesticide controversies divide farmers and residents,pesticide sales per hectare,BNV-D,commune,open
+ENV-17,ENV,Environment and climate,Water quality,polluted water is a grievance,non-compliance of drinking water,Ministry of Health,commune,open
+ENV-18,ENV,Environment and climate,Waste facilities,landfills and incinerators as nuisances,waste sites within 5 km,ADEME / Géorisques,commune,open
+ENV-19,ENV,Environment and climate,Coastal erosion,losing land to the sea,coastline retreat rate,Cerema,commune,open
+AGR-01,AGR,Agriculture and rural economy,Number of farms,farms structure rural communities,farms per commune,Agreste agricultural census,commune,open
+AGR-02,AGR,Agriculture and rural economy,Decline in farm numbers,farm concentration empties villages,change in farms between censuses,Agreste,commune,open
+AGR-03,AGR,Agriculture and rural economy,Farm size,large and small farms have different interests,mean utilised agricultural area per farm,Agreste,commune,open
+AGR-04,AGR,Agriculture and rural economy,Farm specialisation,"crops, livestock, wine have different exposures",dominant farm type (OTEX),Agreste,commune,open
+AGR-05,AGR,Agriculture and rural economy,Farmers' income,low farm incomes and farmer distress,income per farm worker by type,Agreste RICA,region,open
+AGR-06,AGR,Agriculture and rural economy,Dependence on CAP subsidies,EU subsidies shape farmers' relation to Europe,CAP payments per farm,Telepac / ASP,commune,open
+AGR-07,AGR,Agriculture and rural economy,Organic farming share,organic farming reflects different networks,share of organic area,Agence Bio,commune,open
+AGR-08,AGR,Agriculture and rural economy,Age of farmers,farmers without successors,share of farmers over 55 without successor,Agreste,commune,open
+AGR-09,AGR,Agriculture and rural economy,Hunting culture,hunting is a rural identity marker,hunting licences per inhabitant,FNC,department,unknown
+AGR-10,AGR,Agriculture and rural economy,Agricultural land prices,land prices and access to land,price per hectare,SAFER,department,open
+AGR-11,AGR,Agriculture and rural economy,Farmer suicides,distress in farming,suicide rate among farmers,MSA,region,restricted
+IMM-01,IMM,"Immigration, origins and diversity",Share of immigrants,presence of immigrants may raise contact or competition,share of immigrants in population,Insee census,commune,open
+IMM-02,IMM,"Immigration, origins and diversity",Share of immigrants in neighbouring communes,halo effect: proximity without contact,share in communes within 20 km,Insee census,commune,open
+IMM-03,IMM,"Immigration, origins and diversity",Change in share of immigrants,rapid change may matter more than level,change over 10 years,Insee census,commune,open
+IMM-04,IMM,"Immigration, origins and diversity",Origins of immigrants,"different origins, different perceptions",share by region of birth,Insee census,commune,open
+IMM-05,IMM,"Immigration, origins and diversity",Share of foreigners,non-citizens cannot vote,share without French nationality,Insee census,commune,open
+IMM-06,IMM,"Immigration, origins and diversity",Second-generation share,descendants of immigrants,share of children of immigrants,Insee TeO survey,individual,survey
+IMM-07,IMM,"Immigration, origins and diversity",Ethnic diversity,diversity index,fractionalisation by country of birth,Insee census,commune,open
+IMM-08,IMM,"Immigration, origins and diversity",Asylum seeker reception centres,opening of a centre is a visible local event,places in CADA or HUDA,OFII / Ministry of the Interior,commune,unknown
+IMM-09,IMM,"Immigration, origins and diversity",Repatriates from Algeria,pied-noir settlement in 1962,share of repatriates in 1968,historical census,commune,restricted
+IMM-10,IMM,"Immigration, origins and diversity",Harki settlements,harki camps and families,presence of former harki camps,historical sources,commune,unknown
+IMM-11,IMM,"Immigration, origins and diversity",Segregation of immigrants,separation within a city,dissimilarity index by origin,Insee census,commune,open
+IMM-12,IMM,"Immigration, origins and diversity",Emigration of residents,French people leaving abroad,"residents abroad per 1,000",,national,unknown
+IMM-13,IMM,"Immigration, origins and diversity",Intermarriage,mixed couples as a sign of integration,share of mixed couples,Insee census,commune,open
+IMM-14,IMM,"Immigration, origins and diversity",Perceived immigration level,people overestimate immigrant shares,perceived vs actual share,surveys,individual,survey
+REL-01,REL,Religion and cultural heritage,Catholic practice,religious practice historically anchored the right,mass attendance,"Boulard map, surveys",department,unknown
+REL-02,REL,Religion and cultural heritage,Refractory clergy in 1791,long-run religious geography,share of priests refusing the civil constitution,Tackett data,department,unknown
+REL-03,REL,Religion and cultural heritage,Catholic school enrolment,religious schooling as a cultural marker,share of pupils in Catholic schools,Ministry of Education,commune,open
+REL-04,REL,Religion and cultural heritage,Protestant heritage,Protestant areas have distinct traditions,historical Protestant presence,historical sources,commune,unknown
+REL-05,REL,Religion and cultural heritage,Muslim places of worship,visible Islam,"mosques per 1,000 inhabitants",,commune,unknown
+REL-06,REL,Religion and cultural heritage,Church closures and secularisation,decline of parish life,parishes merged or churches closed,dioceses,commune,unknown
+REL-07,REL,Religion and cultural heritage,Regional language and identity,regional identities shape national voting,regional language area,historical sources,commune,unknown
+REL-08,REL,Religion and cultural heritage,Heritage and monuments,historic heritage as identity,listed monuments per commune,Ministry of Culture Mérimée,commune,open
+REL-09,REL,Religion and cultural heritage,Local festivals and traditions,community rituals,festivals per commune,,commune,unknown
+REL-10,REL,Religion and cultural heritage,Self-reported religiosity,religion as an individual marker,importance of religion,ESS / EVS,individual,survey
+SOC-01,SOC,Social ties and civic life,Density of associations,associations create ties and civic skills,"active associations per 1,000 inhabitants",RNA,commune,open
+SOC-02,SOC,Social ties and civic life,Sports club membership,sport builds ties,"sports licences per 1,000",INJEP,commune,open
+SOC-03,SOC,Social ties and civic life,Volunteering,volunteering signals civic engagement,share of volunteers,surveys,individual,survey
+SOC-04,SOC,Social ties and civic life,Blood donation,a proxy for civic altruism,"donors per 1,000",EFS,department,unknown
+SOC-05,SOC,Social ties and civic life,Mayor's tenure,long-serving mayors anchor local politics,years in office of the mayor,RNE,commune,open
+SOC-06,SOC,Social ties and civic life,Municipal council competition,uncontested local elections signal weak local politics,number of lists in municipal election,Ministry of the Interior,commune,open
+SOC-07,SOC,Social ties and civic life,Mayor resignations,difficulty to find local officials,mid-term resignations,RNE,commune,open
+SOC-08,SOC,Social ties and civic life,Local newspaper presence,local press links residents to public life,local titles covering the area,,commune,unknown
+SOC-09,SOC,Social ties and civic life,Places of sociability,"cafés, clubs, markets as meeting places","count per 1,000",BPE / Sirene,commune,open
+SOC-10,SOC,Social ties and civic life,Weekly markets,markets as social places,weekly market in the commune,,commune,unknown
+SOC-11,SOC,Social ties and civic life,Interpersonal trust,trust in others shapes trust in institutions,share saying most people can be trusted,ESS,individual,survey
+SOC-12,SOC,Social ties and civic life,Trust in institutions,"distrust of parliament, parties, media",trust scores,Cevipof barometer,individual,survey
+SOC-13,SOC,Social ties and civic life,Loneliness,felt isolation,share feeling lonely often,surveys,individual,survey
+SOC-14,SOC,Social ties and civic life,Gilets jaunes mobilisation,the 2018-19 movement revealed grievances,roundabout occupations per area,academic mapping,commune,unknown
+SOC-15,SOC,Social ties and civic life,Grand débat participation,participation in the 2019 national debate,contributions per inhabitant,Grand débat open data,commune,open
+SOC-16,SOC,Social ties and civic life,Petition signatures,signatures on national petitions,signatures per adult,,commune,unknown
+SOC-17,SOC,Social ties and civic life,Contact with elected officials,proximity to representatives,inhabitants per municipal councillor,RNE,commune,open
+HEA-01,HEA,Health,Premature mortality,early deaths signal accumulated hardship,"deaths before 65 per 100,000",Inserm CépiDc,commune,open
+HEA-02,HEA,Health,Deaths of despair,"suicide, alcohol and drug deaths","rate per 100,000",Inserm CépiDc,department,open
+HEA-03,HEA,Health,Suicide rate,distress at the population level,"suicides per 100,000",Inserm CépiDc,department,open
+HEA-04,HEA,Health,Alcohol-related mortality,alcohol as a sign of social suffering,"deaths per 100,000",Inserm CépiDc,department,open
+HEA-05,HEA,Health,Chronic disease prevalence,long-term illness,share with long-term illness (ALD),Ameli,commune,open
+HEA-06,HEA,Health,Disability,disability limits participation,disability benefit recipients (AAH),CAF,commune,open
+HEA-07,HEA,Health,Antidepressant consumption,mental distress,"users per 1,000",Ameli / SNDS,department,restricted
+HEA-08,HEA,Health,Obesity,health inequality marker,obesity prevalence,surveys,region,survey
+HEA-09,HEA,Health,Opioid and painkiller use,physical pain from hard work,"users per 1,000",SNDS,department,restricted
+HEA-10,HEA,Health,Self-rated health,how people feel,share in poor health,surveys,individual,survey
+HEA-11,HEA,Health,Covid-19 excess mortality,the pandemic's local toll,excess deaths 2020-2021,Insee,department,open
+HEA-12,HEA,Health,Vaccination rates,trust in public health institutions,Covid-19 vaccination coverage,Ameli,commune,open
+HEA-13,HEA,Health,Health pass protests,opposition to Covid measures,protest events,,commune,unknown
+HEA-14,HEA,Health,Life satisfaction,subjective wellbeing,life satisfaction score,surveys,individual,survey
+SAF-01,SAF,Public safety and crime,Recorded violent offences,violence affects feelings of safety,"assaults per 1,000",SSMSI,commune,open
+SAF-02,SAF,Public safety and crime,Recorded property offences,burglaries and thefts,"burglaries per 1,000 dwellings",SSMSI,commune,open
+SAF-03,SAF,Public safety and crime,Drug trafficking,visible dealing and its violence,"drug offences per 1,000",SSMSI,commune,open
+SAF-04,SAF,Public safety and crime,Vehicle arson,urban unrest marker,"vehicles burnt per 1,000",SSMSI,commune,unknown
+SAF-05,SAF,Public safety and crime,Change in recorded crime,rising crime may matter more than level,change over 5 years,SSMSI,commune,open
+SAF-06,SAF,Public safety and crime,Feeling of insecurity,fear can diverge from recorded crime,share feeling unsafe at home or in neighbourhood,Insee CVS / VRS survey,individual,survey
+SAF-07,SAF,Public safety and crime,Victimisation,direct experience of crime,share victim in last 2 years,Insee VRS survey,individual,survey
+SAF-08,SAF,Public safety and crime,Riots,"urban riots (2005, 2023)",riot events in the commune,academic mapping,commune,unknown
+SAF-09,SAF,Public safety and crime,Terrorist attacks,attacks shape national mood and local trauma,"attacks in the area, national timing",,national,open
+SAF-10,SAF,Public safety and crime,Police staffing,presence of police,"officers per 1,000",Ministry of the Interior,department,unknown
+SAF-11,SAF,Public safety and crime,Municipal police,local policing choices,"municipal police officers per 1,000",Ministry of the Interior,commune,open
+SAF-12,SAF,Public safety and crime,Video surveillance,local security policies,"cameras per 1,000",,commune,unknown
+SAF-13,SAF,Public safety and crime,Incivilities,everyday disorder,reported incivilities,,commune,unknown
+SAF-14,SAF,Public safety and crime,Road deaths,danger on rural roads,"road deaths per 100,000",ONISR,department,open
+FIS-01,FIS,"Public finances, taxes and local policy",Local property tax rate,local taxes burden owners,property tax rate,DGFiP REI,commune,open
+FIS-02,FIS,"Public finances, taxes and local policy",Local tax burden per inhabitant,taxes felt as heavy,local taxes per inhabitant,OFGL,commune,open
+FIS-03,FIS,"Public finances, taxes and local policy",Abolition of housing tax,tax cut as a national measure,housing tax saved per household,DGFiP,commune,open
+FIS-04,FIS,"Public finances, taxes and local policy",State grants to communes,the state's financial support,DGF per inhabitant and its change,DGCL,commune,open
+FIS-05,FIS,"Public finances, taxes and local policy",Local public investment,visible local investment,capital spending per inhabitant,OFGL,commune,open
+FIS-06,FIS,"Public finances, taxes and local policy",Municipal debt,financial constraint on communes,debt per inhabitant,OFGL,commune,open
+FIS-07,FIS,"Public finances, taxes and local policy",Social spending by department,departments fund RSA and elderly care,social spending per inhabitant,DREES,department,open
+FIS-08,FIS,"Public finances, taxes and local policy",Public employment per capita,density of public jobs,"public employees per 1,000",Insee SIASP,commune,open
+FIS-09,FIS,"Public finances, taxes and local policy",EU structural funds,visible European money,EU funds per inhabitant,European Commission,region,open
+FIS-10,FIS,"Public finances, taxes and local policy",Fuel tax increases,carbon tax as a trigger of protest,exposure to carbon component,modelling,commune,unknown
+FIS-11,FIS,"Public finances, taxes and local policy",Tax on fortune reform,perceived fiscal favour to the rich,national timing,,national,open
+FIS-12,FIS,"Public finances, taxes and local policy",Pension reform exposure,pension reforms hit specific cohorts and jobs,share of workers affected by the reform,modelling,commune,unknown
+FIS-13,FIS,"Public finances, taxes and local policy",Unemployment insurance reform,reforms cut benefits for some,share of jobseekers affected,Unédic,department,unknown
+FIS-14,FIS,"Public finances, taxes and local policy",Public sector job cuts,withdrawal of public jobs,change in public employment,Insee SIASP,commune,open
+FIS-15,FIS,"Public finances, taxes and local policy",Municipal political colour,who runs the town,party of the mayor,Ministry of the Interior,commune,open
+FIS-16,FIS,"Public finances, taxes and local policy",Local housing policy,compliance with social housing quota (SRU),SRU deficit and penalties,Ministry of Housing,commune,open
+POL-01,POL,Political supply and history,Number of candidates,fragmentation of supply,candidates or lists on the ballot,Ministry of the Interior,commune,open
+POL-02,POL,Political supply and history,Candidate from the area,local candidates attract local votes,candidate born or elected locally,,constituency,unknown
+POL-03,POL,Political supply and history,Incumbent deputy,incumbency advantage,incumbent standing again and party,Ministry of the Interior,constituency,open
+POL-04,POL,Political supply and history,Party local presence,activists and local branches mobilise,"party members, local elected officials",RNE,commune,open
+POL-05,POL,Political supply and history,Past vote for the same party,political inertia and habit,score in previous elections,Ministry of the Interior,commune,open
+POL-06,POL,Political supply and history,Past left vote,decline of a left tradition,left score in earlier decades,Cagé-Piketty,commune,open
+POL-07,POL,Political supply and history,Past communist vote,former communist strongholds,PCF score in 1970s-80s,Cagé-Piketty,commune,open
+POL-08,POL,Political supply and history,Past Gaullist vote,traditional right strength,Gaullist score historically,Cagé-Piketty,commune,open
+POL-09,POL,Political supply and history,Vote at 2005 EU referendum,early sign of the open/closed divide,No share in 2005,Ministry of the Interior,commune,open
+POL-10,POL,Political supply and history,Vote at Maastricht 1992,early Euroscepticism,No share in 1992,Ministry of the Interior,commune,open
+POL-11,POL,Political supply and history,Collapse of governing parties,vacuum left by the PS and LR,change in PS + LR score,Ministry of the Interior,commune,open
+POL-12,POL,Political supply and history,Republican front,second-round coalitions against a party,presence of withdrawals,,constituency,unknown
+POL-13,POL,Political supply and history,Campaign spending,resources of candidates,declared spending per voter,CNCCFP,constituency,open
+POL-14,POL,Political supply and history,Candidate visits,campaign stops,visits by major candidates,press,commune,unknown
+POL-15,POL,Political supply and history,Mayor's endorsement,local notables endorse candidates,presidential endorsements (parrainages),Conseil constitutionnel,commune,open
+POL-16,POL,Political supply and history,Proportional or majority rules,electoral system shapes strategic vote,election type,,national,open
+POL-17,POL,Political supply and history,Coattails of national figures,popularity of leaders,approval of party leaders,polls,national,survey
+POL-18,POL,Political supply and history,Government approval,punishment of incumbents,presidential approval rate,polls,national,survey
+POL-19,POL,Political supply and history,Scandals,corruption affairs,scandals involving local or national figures,press,national,unknown
+POL-20,POL,Political supply and history,Dissolution and snap elections,surprise elections change campaign dynamics,election called early,,national,open
+ELE-01,ELE,Electoral mechanics and turnout costs,Registration rate,unregistered citizens do not vote,registered / adult citizens,Insee electoral register,commune,open
+ELE-02,ELE,Electoral mechanics and turnout costs,Misregistration,registered elsewhere than where living,share misregistered,Insee,commune,unknown
+ELE-03,ELE,Electoral mechanics and turnout costs,Distance to polling station,travel cost of voting,mean distance to polling station,REU + addresses,iris,open
+ELE-04,ELE,Electoral mechanics and turnout costs,Proxy votes,ease of voting by proxy,"proxies per 1,000 voters",Ministry of the Interior,commune,open
+ELE-05,ELE,Electoral mechanics and turnout costs,Weather on election day,rain and sun change turnout,rainfall and temperature on the day,Météo-France,commune,open
+ELE-06,ELE,Electoral mechanics and turnout costs,School holidays,holiday zones affect presence,election during holidays in the zone,calendar,zone,open
+ELE-07,ELE,Electoral mechanics and turnout costs,Election date in the year,season and context,date,,national,open
+ELE-08,ELE,Electoral mechanics and turnout costs,Number of polling stations,station size and queues,voters per station,Ministry of the Interior,commune,open
+ELE-09,ELE,Electoral mechanics and turnout costs,Voting machines,machines in some communes,use of voting machines,Ministry of the Interior,commune,unknown
+ELE-10,ELE,Electoral mechanics and turnout costs,Spoilt and blank votes,protest within participation,share of votes,Ministry of the Interior,commune,open
+ELE-11,ELE,Electoral mechanics and turnout costs,Closeness of the race,close races mobilise,margin in previous round or polls,derived,constituency,open
+ELE-12,ELE,Electoral mechanics and turnout costs,Time since last election,voter fatigue,days since previous vote,derived,national,open
+MED-01,MED,"Media, information and digital",Local press circulation,local press and civic information,"circulation per 1,000",ACPM,department,unknown
+MED-02,MED,"Media, information and digital",Closure of local newspapers,news deserts,titles closed,,commune,unknown
+MED-03,MED,"Media, information and digital",Television viewing,TV as main source of news,hours of TV per day,Médiamétrie,individual,restricted
+MED-04,MED,"Media, information and digital",News channel audience,24-hour news channels frame issues,audience share of news channels,Médiamétrie,region,restricted
+MED-05,MED,"Media, information and digital",Media ownership concentration,owners' influence on coverage,,,national,unknown
+MED-06,MED,"Media, information and digital",Crime and immigration coverage,salience of issues in media,share of airtime on crime and immigration,INA,national,unknown
+MED-07,MED,"Media, information and digital",Social media use,online information and mobilisation,share using social networks for news,surveys,individual,survey
+MED-08,MED,"Media, information and digital",Internet use,digital inclusion,share of non-users,Insee,region,survey
+MED-09,MED,"Media, information and digital",Digital illiteracy,difficulty with online procedures,illectronism rate,Insee,region,survey
+MED-10,MED,"Media, information and digital",Exposure to disinformation,false information circulation,,,individual,unknown
+MED-11,MED,"Media, information and digital",Online search interest,salience of topics,"search trends for immigration, purchasing power",search engines,region,unknown
+LIF-01,LIF,Consumption and lifestyle,Supermarket access,consumption patterns,hypermarket within 15 minutes,BPE,commune,open
+LIF-02,LIF,Consumption and lifestyle,Fast-food density,lifestyle markers,"fast-food outlets per 1,000",Sirene,commune,open
+LIF-03,LIF,Consumption and lifestyle,Tobacco shops and gambling,gambling as a marker,"betting outlets per 1,000",FDJ / Sirene,commune,unknown
+LIF-04,LIF,Consumption and lifestyle,Holiday departure rate,inability to go on holiday,share of people who did not leave,surveys,individual,survey
+LIF-05,LIF,Consumption and lifestyle,Pet ownership,lifestyle and household type,,,individual,unknown
+LIF-06,LIF,Consumption and lifestyle,Car type and age,old diesel cars face restrictions,"mean age of registered cars, diesel share",SDES vehicle registry,commune,open
+LIF-07,LIF,Consumption and lifestyle,Swimming pools,private wealth signals,private pools per dwelling,aerial imagery studies,commune,unknown
+LIF-08,LIF,Consumption and lifestyle,Hunting and fishing licences,rural leisure,licences per inhabitant,FNC / FNPF,department,unknown
+LIF-09,LIF,Consumption and lifestyle,Cultural participation,cultural practices and capital,"museum, theatre attendance",Ministry of Culture survey,individual,survey
+LIF-10,LIF,Consumption and lifestyle,Sport practice type,"football, rugby, hunting, golf as social markers",licences by sport,INJEP,commune,open
+LIF-11,LIF,Consumption and lifestyle,Organic food consumption,lifestyle and values,,,individual,survey
+VAL-01,VAL,Values and attitudes,Left-right self-placement,political identity,0-10 scale,ESS / Cevipof,individual,survey
+VAL-02,VAL,Values and attitudes,Attitudes to immigration,views on immigration,immigration good or bad for the country,ESS,individual,survey
+VAL-03,VAL,Values and attitudes,Authoritarian values,preference for order and authority,attitude scales,ESS / EVS,individual,survey
+VAL-04,VAL,Values and attitudes,Economic liberalism,views on markets and state,attitude scales,surveys,individual,survey
+VAL-05,VAL,Values and attitudes,Euroscepticism,views on the EU,attitude to EU membership,Eurobarometer,individual,survey
+VAL-06,VAL,Values and attitudes,Pessimism about the future,decline narratives,expectations for children's future,surveys,individual,survey
+VAL-07,VAL,Values and attitudes,Feeling of being left behind,relative deprivation,feeling forgotten by the state,surveys,individual,survey
+VAL-08,VAL,Values and attitudes,Nostalgia,longing for the past,belief that things were better before,surveys,individual,survey
+VAL-09,VAL,Values and attitudes,Conspiracy beliefs,distrust of official accounts,agreement with conspiracy statements,surveys,individual,survey
+VAL-10,VAL,Values and attitudes,Attitudes to gender and sexuality,cultural liberalism,attitude scales,ESS,individual,survey
+VAL-11,VAL,Values and attitudes,Environmental concern,priority given to climate,concern scales,surveys,individual,survey
+VAL-12,VAL,Values and attitudes,Perceived corruption,politicians seen as corrupt,share agreeing,Cevipof,individual,survey
+VAL-13,VAL,Values and attitudes,National identity,importance of being French,attitude scales,surveys,individual,survey
+VAL-14,VAL,Values and attitudes,Anti-elitism and populism,people versus elites,populism scales,surveys,individual,survey
+VAL-15,VAL,Values and attitudes,Political interest,engagement with politics,interest in politics,ESS,individual,survey
+VAL-16,VAL,Values and attitudes,Partisan identification,attachment to a party,feeling close to a party,Cevipof,individual,survey
+SHK-01,SHK,Shocks and events,Economic crises,2008 and its aftermath,local job losses in the crisis,Urssaf,commune,open
+SHK-02,SHK,Shocks and events,Inflation episodes,price rises erode purchasing power,inflation rate in year before election,Insee,national,open
+SHK-03,SHK,Shocks and events,Energy price shock,2022 energy price rises,electricity and gas price change,CRE,national,open
+SHK-04,SHK,Shocks and events,Migration crisis,2015 refugee arrivals in Europe,asylum applications,OFPRA,national,open
+SHK-05,SHK,Shocks and events,Terror attacks,2015-2016 attacks,attacks near election date,,national,open
+SHK-06,SHK,Shocks and events,Pandemic and lockdowns,Covid restrictions,lockdown days,,national,open
+SHK-07,SHK,Shocks and events,Local factory announcement,dated announcements of closure,closure announced within a year,press,commune,unknown
+SHK-08,SHK,Shocks and events,Local crime events with media coverage,high-profile local events,,press,commune,unknown
+SHK-09,SHK,Shocks and events,Natural disaster before the vote,disasters and blame,CatNat in year before,Géorisques,commune,open
+SHK-10,SHK,Shocks and events,Sports victories,national mood effects,national team results,,national,open
+SHK-11,SHK,Shocks and events,Strikes and transport disruptions,pension reform strikes,strike days,,national,unknown
+HIS-01,HIS,Historical legacies,Occupied versus free zone 1940-42,wartime history shaped later politics,zone in 1940,historical maps,commune,open
+HIS-02,HIS,Historical legacies,Resistance activity,memory of resistance,resistance events,historical sources,department,unknown
+HIS-03,HIS,Historical legacies,Industrial past in 1900,long-run industrial identity,industrial employment in 1900,historical census,department,unknown
+HIS-04,HIS,Historical legacies,Agrarian structure in the 19th century,sharecropping versus small owners,land tenure historical data,historical sources,department,unknown
+HIS-05,HIS,Historical legacies,Historical left strongholds,red belts,long-run left vote,Cagé-Piketty,commune,open
+HIS-06,HIS,Historical legacies,Poujadism,1956 shopkeepers' revolt,Poujadist vote in 1956,historical results,department,unknown
+HIS-07,HIS,Historical legacies,Algerian war conscription,war memories,,,department,unknown
+HIS-08,HIS,Historical legacies,Post-war reconstruction,destroyed towns rebuilt,share of buildings destroyed in WWII,historical sources,commune,unknown
+HIS-09,HIS,Historical legacies,Railway history,19th-century railway network,station in 1900,historical sources,commune,unknown
+HIS-10,HIS,Historical legacies,Historical emigration,rural exodus history,population peak year,Cassini / EHESS,commune,open
+HIS-11,HIS,Historical legacies,Population peak loss,population lost since historical peak,current / historical peak population,EHESS Cassini,commune,open
+GLO-01,GLO,International exposure,Export orientation,exporters gain from openness,share of jobs in exporting firms,customs + Urssaf,zone,restricted
+GLO-02,GLO,International exposure,Foreign tourism,contact with foreigners,foreign overnight stays per resident,Insee,department,open
+GLO-03,GLO,International exposure,Erasmus and study abroad,experience of Europe,,,individual,survey
+GLO-04,GLO,International exposure,Twinning with foreign towns,local international ties,twinnings per commune,,commune,unknown
+GLO-05,GLO,International exposure,Exposure to posted workers,competition from posted foreign workers,"posted workers per 1,000 jobs",DGT,region,unknown
+GLO-06,GLO,International exposure,Relocations announced,offshoring announcements,relocations per area,,zone,unknown
+TIM-01,TIM,Time and generation,Election year,national context of each election,year,,national,open
+TIM-02,TIM,Time and generation,Birth cohort,generation effects,decade of birth,,individual,open
+TIM-03,TIM,Time and generation,Age at first vote,formative elections,election when cohort first voted,derived,individual,open
+TIM-04,TIM,Time and generation,Years since last shock,fading of shocks over time,"years since closure, disaster",derived,commune,open
+TIM-05,TIM,Time and generation,Economic cycle phase,boom or bust,GDP growth in year before,Insee,national,open
